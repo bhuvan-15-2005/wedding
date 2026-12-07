@@ -1,0 +1,6 @@
+{
+  "name": "The Royal Wedding — Digital Invitation",
+  "description": "A cinematic 3D royal Indian wedding digital invitation featuring an animated velvet wax-seal envelope, Three.js Rajasthani palace entrance, wedding itinerary, live countdown, directions, and WhatsApp RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

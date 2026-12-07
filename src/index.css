@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-royal-maroon: #26060E;
+  --color-royal-burgundy: #4A0D1C;
+  --color-royal-crimson: #7A1428;
+  --color-champagne-gold: #D4AF37;
+  --color-soft-gold: #EAD18A;
+  --color-antique-gold: #A87E26;
+  --color-royal-ivory: #FAF3E3;
+  --color-warm-parchment: #F3E6CC;
+  --color-peacock-blue: #0F4C5C;
+  --color-marigold: #D97706;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    background-color: #1A050A;
+    color: #FAF3E3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Ornamental gold foil shimmer text */
+.text-gold-foil {
+  background: linear-gradient(
+    135deg,
+    #b6892b 0%,
+    #f3df9b 30%,
+    #d4af37 52%,
+    #fae9b6 75%,
+    #a87c24 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Velvet weave texture for royal maroon sections */
+.bg-royal-velvet {
+  background-color: #24060D;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(122, 20, 40, 0.42) 0%, rgba(36, 6, 13, 0.92) 65%),
+    radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(15, 76, 92, 0.14) 0%, transparent 45%);
+}
+
+/* Fine handmade ivory paper texture */
+.bg-royal-parchment {
+  background-color: #FAF3E3;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(122, 20, 40, 0.06) 0%, transparent 55%);
+}
+
+/* Subtle gold filigree border pattern */
+.border-gold-ornate {
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  box-shadow:
+    inset 0 0 0 1px rgba(212, 175, 55, 0.14),
+    0 24px 60px -18px rgba(10, 2, 4, 0.65);
+}
+
+/* Slow ambient mandala rotation */
+@keyframes royal-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-royal-spin {
+  animation: royal-spin-slow 72s linear infinite;
+}
+
+/* Gentle floating petals animation */
+@keyframes petal-drift {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.58;
+  }
+  100% {
+    transform: translate3d(48px, 106vh, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+.animate-petal-drift {
+  animation-name: petal-drift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-royal-spin,
+  .animate-petal-drift {
+    animation: none !important;
+  }
+}
