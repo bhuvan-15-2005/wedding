@@ -37,3 +37,4 @@ To use your own royalty-free MP3 file:
 
 ### 4. RSVP Mode
 The RSVP section validates guest details on the frontend and prepares a pre-filled WhatsApp RSVP message sent directly to the host's configured `rsvp.whatsappNumber`. No backend database is active by default; connect a backend API or database endpoint in `src/components/RSVP.tsx` if you also wish to store responses server-side.
+
